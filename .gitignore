@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+
+# Keep personal game dumps and Ren'Py saves out of Git.
+/class-of-09/Class of '09/*
+!/class-of-09/Class of '09/game/
+/class-of-09/Class of '09/game/*
+!/class-of-09/Class of '09/game/mac_compat.rpy
+
+/re-up/Class of 09 The Re Up/*
+!/re-up/Class of 09 The Re Up/game/
+/re-up/Class of 09 The Re Up/game/*
+!/re-up/Class of 09 The Re Up/game/mac_windowed.rpy
