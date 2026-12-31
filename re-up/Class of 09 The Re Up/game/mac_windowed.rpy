@@ -3,6 +3,7 @@
 
 init 999 python:
     config.default_fullscreen = False
+    config.keymap['toggle_skip'] = []
 
 init 2000 python:
     # Apply this on each launch because the bundled game defaults to fullscreen.
